@@ -1,0 +1,101 @@
+
+# documentation.txt
+
+## 📊 Project: Market Sales Data Visualization
+
+### 1. Overview  
+This project visualizes **market sales data** using **JustPy** (Python + Quasar + HighCharts).  
+It reads sales records from a CSV file (`reliance_mart_sales.csv`) and generates **interactive charts** for different analytical perspectives.  
+
+The goal: provide insights into sales performance over **time, categories, and products**.  
+
+---
+
+### 2. Requirements  
+
+Install dependencies before running:  
+
+```bash
+pip install justpy pandas matplotlib pytz
+```
+
+---
+
+### 3. Dataset (CSV file: `reliance_mart_sales.csv`)  
+- Columns:  
+  - `Invoice_ID` → Unique invoice number  
+  - `Date` → Date of transaction  
+  - `Store_Location` → Location of store  
+  - `Product_Category` → Category (e.g., Groceries, Beverages, Clothing, etc.)  
+  - `Product_Name` → Product sold  
+  - `Quantity` → Number of units sold  
+  - `Price` → Price per unit  
+  - `Total_Sales` → Quantity × Price  
+
+---
+
+### 4. Files & Their Functionality  
+
+#### **File 1 → basic_homepage.py**  
+- Creates a simple homepage using JustPy.  
+- Displays **title** (`Analysis of Market Sales`) and **subtitle** (`These Graphs represent Market Sales`).  
+- Acts as a starting page.  
+
+---
+
+#### **File 2 → daily_average_chart.py**  
+- Loads sales data from CSV.  
+- Groups by **Date** and calculates **daily average sales**.  
+- Uses **HighCharts spline chart** to plot *Average Sales by Day*.  
+- `xAxis` = Dates  
+- `yAxis` = Average daily sales  
+
+---
+
+#### **File 3 → monthly_average_chart.py**  
+- Reads data from CSV.  
+- Converts dates into `Year-Month` format.  
+- Groups by **Month** and calculates **average sales**.  
+- Plots *Average Sales by Month* using **HighCharts spline chart**.  
+
+---
+
+#### **File 4 → monthly_category_chart.py**  
+- Groups sales data by **Month + Product Category**.  
+- Calculates **average monthly sales per category**.  
+- Creates **area spline chart** (stacked-like visualization).  
+- `xAxis` = Months  
+- `series` = Each Product Category with its sales trend  
+
+---
+
+#### **File 5 → category_share_piechart.py**  
+- Aggregates **total sales per category**.  
+- Converts into **percentage share** of sales.  
+- Creates a **Pie Chart** to show *Market Sales Share by Category*.  
+- Useful for identifying top-performing categories.  
+
+---
+
+### 5. How to Run  
+
+Run any file with:  
+```bash
+python filename.py
+```
+
+Example:  
+```bash
+python daily_average_chart.py
+```
+
+- A local server will start (default: http://127.0.0.1:8000).  
+- Open in browser to view the chart.  
+
+---
+
+### 6. Future Improvements  
+- Add filtering options (store location, product).  
+- Combine all charts into a **single dashboard**.  
+- Export charts as **PDF/Images**.  
+- Add real-time data streaming.  

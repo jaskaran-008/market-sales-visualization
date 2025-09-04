@@ -1,0 +1,301 @@
+Invoice_ID,Date,Store_Location,Product_Category,Product_Name,Quantity,Price,Total_Sales
+INV0001,2024-03-11,Kolkata,Groceries,Rice,4,485.26,1941.04
+INV0002,2024-05-31,Mumbai,Groceries,Sugar,7,111.98,783.86
+INV0003,2024-05-09,Delhi,Groceries,Wheat Flour,10,101.75,1017.5
+INV0004,2024-02-26,Hyderabad,Beverages,Water Bottle,8,1199.07,9592.56
+INV0005,2024-04-18,Kolkata,Groceries,Wheat Flour,6,591.85,3551.1
+INV0006,2024-01-24,Mumbai,Beverages,Soft Drink,7,238.6,1670.2
+INV0007,2024-01-12,Bengaluru,Electronics,LED Bulb,8,1095.64,8765.12
+INV0008,2024-03-16,Chennai,Clothing,Shirt,10,1776.63,17766.3
+INV0009,2024-06-29,Delhi,Electronics,LED Bulb,2,139.36,278.72
+INV0010,2024-02-29,Mumbai,Beverages,Soft Drink,2,791.25,1582.5
+INV0011,2024-04-04,Delhi,Clothing,Jeans,6,458.54,2751.24
+INV0012,2024-06-11,Chennai,Electronics,Earphones,3,1091.57,3274.71
+INV0013,2024-04-07,Hyderabad,Beverages,Coffee,5,1979.57,9897.85
+INV0014,2024-03-24,Kolkata,Household,Soap,1,496.64,496.64
+INV0015,2024-03-09,Hyderabad,Groceries,Pulses,2,461.42,922.84
+INV0016,2024-06-16,Delhi,Household,Shampoo,8,821.48,6571.84
+INV0017,2024-02-05,Bengaluru,Clothing,T-Shirt,4,1502.73,6010.92
+INV0018,2024-05-29,Kolkata,Household,Shampoo,7,1800.75,12605.25
+INV0019,2024-02-05,Delhi,Clothing,Jeans,9,1012.36,9111.24
+INV0020,2024-06-09,Delhi,Groceries,Rice,3,1594.55,4783.65
+INV0021,2024-04-08,Mumbai,Clothing,Saree,7,1211.98,8483.86
+INV0022,2024-05-21,Bengaluru,Clothing,Saree,1,1376.55,1376.55
+INV0023,2024-07-15,Bengaluru,Groceries,Sugar,6,267.53,1605.18
+INV0024,2024-01-01,Hyderabad,Clothing,T-Shirt,5,1945.18,9725.9
+INV0025,2024-06-09,Mumbai,Beverages,Water Bottle,5,1691.26,8456.3
+INV0026,2024-02-09,Delhi,Household,Cleaner,6,1536.9,9221.4
+INV0027,2024-06-02,Mumbai,Household,Cleaner,6,1002.78,6016.68
+INV0028,2024-03-02,Bengaluru,Groceries,Pulses,1,519.7,519.7
+INV0029,2024-07-06,Mumbai,Household,Detergent,8,1641.25,13130.0
+INV0030,2024-06-17,Delhi,Household,Soap,8,1896.35,15170.8
+INV0031,2024-06-04,Chennai,Beverages,Soft Drink,7,1930.51,13513.57
+INV0032,2024-03-20,Kolkata,Household,Soap,7,1990.54,13933.78
+INV0033,2024-04-25,Chennai,Electronics,Smart Watch,2,533.42,1066.84
+INV0034,2024-05-30,Mumbai,Groceries,Pulses,9,498.72,4488.48
+INV0035,2024-06-30,Mumbai,Beverages,Tea,1,496.44,496.44
+INV0036,2024-05-11,Mumbai,Groceries,Pulses,4,593.03,2372.12
+INV0037,2024-02-03,Chennai,Clothing,T-Shirt,10,1173.61,11736.1
+INV0038,2024-02-18,Hyderabad,Beverages,Juice,2,239.02,478.04
+INV0039,2024-04-15,Hyderabad,Clothing,Jeans,8,1734.48,13875.84
+INV0040,2024-04-13,Mumbai,Groceries,Rice,6,1611.16,9666.96
+INV0041,2024-02-18,Delhi,Groceries,Wheat Flour,9,924.8,8323.2
+INV0042,2024-04-28,Bengaluru,Clothing,T-Shirt,4,1755.25,7021.0
+INV0043,2024-01-26,Chennai,Groceries,Oil,1,1321.68,1321.68
+INV0044,2024-07-11,Mumbai,Household,Detergent,4,374.31,1497.24
+INV0045,2024-04-12,Delhi,Clothing,Jacket,1,371.04,371.04
+INV0046,2024-07-19,Bengaluru,Groceries,Oil,8,606.24,4849.92
+INV0047,2024-02-18,Delhi,Household,Toothpaste,5,474.52,2372.6
+INV0048,2024-05-18,Kolkata,Groceries,Sugar,1,1508.55,1508.55
+INV0049,2024-05-02,Chennai,Groceries,Rice,9,1842.8,16585.2
+INV0050,2024-05-10,Mumbai,Household,Soap,2,1710.12,3420.24
+INV0051,2024-06-21,Mumbai,Groceries,Sugar,4,837.36,3349.44
+INV0052,2024-06-01,Chennai,Household,Soap,1,1257.79,1257.79
+INV0053,2024-05-13,Chennai,Clothing,Saree,6,1872.68,11236.08
+INV0054,2024-03-08,Delhi,Beverages,Soft Drink,7,305.21,2136.47
+INV0055,2024-07-11,Bengaluru,Electronics,Smart Watch,2,68.17,136.34
+INV0056,2024-01-19,Mumbai,Household,Cleaner,9,465.65,4190.85
+INV0057,2024-01-18,Bengaluru,Electronics,Charger,4,770.58,3082.32
+INV0058,2024-06-29,Chennai,Beverages,Juice,5,1242.77,6213.85
+INV0059,2024-05-21,Kolkata,Household,Detergent,5,1866.92,9334.6
+INV0060,2024-01-30,Bengaluru,Groceries,Wheat Flour,2,1497.71,2995.42
+INV0061,2024-06-03,Bengaluru,Beverages,Soft Drink,4,1449.34,5797.36
+INV0062,2024-05-05,Chennai,Beverages,Soft Drink,5,1815.41,9077.05
+INV0063,2024-04-18,Kolkata,Groceries,Rice,5,135.97,679.85
+INV0064,2024-03-08,Kolkata,Electronics,Charger,3,1495.4,4486.2
+INV0065,2024-01-03,Chennai,Household,Toothpaste,2,196.73,393.46
+INV0066,2024-04-04,Mumbai,Beverages,Water Bottle,10,1127.42,11274.2
+INV0067,2024-03-19,Mumbai,Clothing,T-Shirt,6,1803.01,10818.06
+INV0068,2024-06-23,Delhi,Groceries,Pulses,4,1350.52,5402.08
+INV0069,2024-06-07,Hyderabad,Electronics,LED Bulb,3,1855.24,5565.72
+INV0070,2024-04-15,Delhi,Beverages,Coffee,1,399.75,399.75
+INV0071,2024-07-07,Kolkata,Electronics,Smart Watch,4,570.27,2281.08
+INV0072,2024-04-30,Mumbai,Groceries,Oil,4,439.17,1756.68
+INV0073,2024-02-28,Bengaluru,Clothing,Jeans,4,96.15,384.6
+INV0074,2024-03-12,Bengaluru,Beverages,Juice,2,1935.43,3870.86
+INV0075,2024-05-10,Kolkata,Electronics,Power Bank,7,1375.06,9625.42
+INV0076,2024-01-30,Mumbai,Household,Shampoo,5,398.21,1991.05
+INV0077,2024-06-01,Mumbai,Electronics,Earphones,7,724.09,5068.63
+INV0078,2024-05-10,Chennai,Electronics,Smart Watch,2,801.13,1602.26
+INV0079,2024-01-12,Bengaluru,Household,Soap,7,53.3,373.1
+INV0080,2024-04-20,Bengaluru,Household,Soap,2,1900.31,3800.62
+INV0081,2024-06-18,Bengaluru,Electronics,LED Bulb,2,1453.52,2907.04
+INV0082,2024-06-19,Bengaluru,Electronics,LED Bulb,7,686.06,4802.42
+INV0083,2024-02-19,Delhi,Electronics,LED Bulb,7,1346.61,9426.27
+INV0084,2024-05-25,Chennai,Clothing,T-Shirt,5,841.85,4209.25
+INV0085,2024-02-23,Bengaluru,Groceries,Pulses,7,1582.23,11075.61
+INV0086,2024-04-23,Hyderabad,Household,Shampoo,8,1367.47,10939.76
+INV0087,2024-02-13,Kolkata,Household,Toothpaste,2,603.38,1206.76
+INV0088,2024-07-11,Mumbai,Household,Shampoo,4,1361.95,5447.8
+INV0089,2024-01-07,Delhi,Beverages,Coffee,1,527.44,527.44
+INV0090,2024-04-26,Mumbai,Clothing,Saree,7,1777.97,12445.79
+INV0091,2024-06-27,Kolkata,Household,Soap,7,1014.04,7098.28
+INV0092,2024-06-25,Kolkata,Beverages,Coffee,1,1790.69,1790.69
+INV0093,2024-02-15,Delhi,Groceries,Oil,9,955.87,8602.83
+INV0094,2024-04-26,Mumbai,Household,Soap,3,1612.76,4838.28
+INV0095,2024-03-22,Chennai,Household,Cleaner,8,1244.67,9957.36
+INV0096,2024-04-24,Chennai,Household,Toothpaste,3,1500.13,4500.39
+INV0097,2024-07-11,Bengaluru,Clothing,Jacket,4,1687.73,6750.92
+INV0098,2024-06-09,Hyderabad,Electronics,LED Bulb,4,585.47,2341.88
+INV0099,2024-03-10,Delhi,Groceries,Pulses,6,673.43,4040.58
+INV0100,2024-02-08,Delhi,Household,Detergent,4,796.92,3187.68
+INV0101,2024-04-16,Mumbai,Beverages,Coffee,7,695.22,4866.54
+INV0102,2024-02-22,Mumbai,Clothing,Jacket,7,809.48,5666.36
+INV0103,2024-04-07,Chennai,Household,Detergent,8,61.5,492.0
+INV0104,2024-04-17,Hyderabad,Electronics,Power Bank,9,1507.66,13568.94
+INV0105,2024-05-04,Delhi,Household,Cleaner,4,582.22,2328.88
+INV0106,2024-03-27,Hyderabad,Clothing,Shirt,7,1462.15,10235.05
+INV0107,2024-05-16,Chennai,Clothing,T-Shirt,1,1818.51,1818.51
+INV0108,2024-01-07,Kolkata,Household,Cleaner,2,1303.36,2606.72
+INV0109,2024-01-13,Delhi,Beverages,Juice,5,789.25,3946.25
+INV0110,2024-03-27,Bengaluru,Beverages,Juice,7,592.6,4148.2
+INV0111,2024-04-30,Mumbai,Clothing,Jeans,1,1510.6,1510.6
+INV0112,2024-06-15,Delhi,Groceries,Pulses,2,1573.4,3146.8
+INV0113,2024-02-21,Delhi,Groceries,Rice,1,1261.6,1261.6
+INV0114,2024-06-20,Hyderabad,Beverages,Coffee,2,1149.74,2299.48
+INV0115,2024-03-06,Kolkata,Beverages,Juice,6,377.19,2263.14
+INV0116,2024-03-20,Delhi,Household,Detergent,2,1178.44,2356.88
+INV0117,2024-04-06,Kolkata,Electronics,LED Bulb,7,1885.87,13201.09
+INV0118,2024-06-25,Chennai,Beverages,Tea,4,248.71,994.84
+INV0119,2024-05-24,Mumbai,Electronics,LED Bulb,1,727.05,727.05
+INV0120,2024-05-09,Mumbai,Clothing,Jeans,6,74.67,448.02
+INV0121,2024-04-20,Mumbai,Clothing,Jacket,6,1289.39,7736.34
+INV0122,2024-02-15,Hyderabad,Clothing,T-Shirt,9,1932.67,17394.03
+INV0123,2024-07-17,Chennai,Electronics,LED Bulb,8,956.5,7652.0
+INV0124,2024-03-03,Bengaluru,Household,Shampoo,2,593.91,1187.82
+INV0125,2024-05-25,Hyderabad,Clothing,T-Shirt,10,1352.97,13529.7
+INV0126,2024-03-24,Hyderabad,Electronics,Earphones,3,1000.72,3002.16
+INV0127,2024-03-12,Bengaluru,Electronics,Power Bank,10,1417.31,14173.1
+INV0128,2024-05-12,Mumbai,Electronics,LED Bulb,4,216.95,867.8
+INV0129,2024-07-13,Chennai,Clothing,Jacket,4,1396.69,5586.76
+INV0130,2024-01-24,Mumbai,Clothing,Jacket,5,482.11,2410.55
+INV0131,2024-05-28,Kolkata,Beverages,Soft Drink,6,972.86,5837.16
+INV0132,2024-07-09,Hyderabad,Household,Shampoo,9,695.04,6255.36
+INV0133,2024-03-05,Bengaluru,Clothing,Jeans,4,285.28,1141.12
+INV0134,2024-07-09,Mumbai,Beverages,Soft Drink,9,1904.21,17137.89
+INV0135,2024-07-08,Delhi,Beverages,Coffee,8,589.17,4713.36
+INV0136,2024-03-13,Chennai,Household,Cleaner,2,1673.63,3347.26
+INV0137,2024-02-15,Bengaluru,Electronics,Charger,5,77.59,387.95
+INV0138,2024-01-12,Bengaluru,Household,Soap,1,1129.05,1129.05
+INV0139,2024-01-04,Mumbai,Beverages,Juice,10,604.46,6044.6
+INV0140,2024-02-17,Bengaluru,Clothing,Jacket,1,542.33,542.33
+INV0141,2024-04-12,Mumbai,Clothing,Shirt,8,194.46,1555.68
+INV0142,2024-05-24,Delhi,Groceries,Wheat Flour,5,216.1,1080.5
+INV0143,2024-07-14,Chennai,Beverages,Tea,7,1232.32,8626.24
+INV0144,2024-04-07,Chennai,Household,Soap,8,1821.58,14572.64
+INV0145,2024-03-19,Hyderabad,Electronics,LED Bulb,10,1261.0,12610.0
+INV0146,2024-06-09,Delhi,Household,Detergent,4,566.06,2264.24
+INV0147,2024-02-14,Delhi,Groceries,Wheat Flour,9,196.38,1767.42
+INV0148,2024-06-25,Hyderabad,Groceries,Oil,10,966.33,9663.3
+INV0149,2024-06-29,Bengaluru,Groceries,Wheat Flour,5,1420.83,7104.15
+INV0150,2024-02-29,Kolkata,Clothing,Shirt,5,1586.26,7931.3
+INV0151,2024-01-30,Hyderabad,Household,Soap,9,488.38,4395.42
+INV0152,2024-01-19,Delhi,Beverages,Soft Drink,1,373.55,373.55
+INV0153,2024-05-25,Kolkata,Electronics,LED Bulb,5,906.35,4531.75
+INV0154,2024-04-13,Kolkata,Clothing,Jeans,5,1025.92,5129.6
+INV0155,2024-06-02,Mumbai,Clothing,Jacket,1,1784.37,1784.37
+INV0156,2024-01-07,Bengaluru,Electronics,LED Bulb,2,496.4,992.8
+INV0157,2024-07-14,Mumbai,Household,Cleaner,5,1173.68,5868.4
+INV0158,2024-06-15,Chennai,Beverages,Juice,8,1836.34,14690.72
+INV0159,2024-06-11,Hyderabad,Beverages,Water Bottle,8,1939.66,15517.28
+INV0160,2024-03-26,Hyderabad,Clothing,Jeans,6,1356.76,8140.56
+INV0161,2024-06-26,Hyderabad,Beverages,Soft Drink,8,612.02,4896.16
+INV0162,2024-04-26,Mumbai,Clothing,Saree,2,663.31,1326.62
+INV0163,2024-05-11,Hyderabad,Electronics,Earphones,1,1332.44,1332.44
+INV0164,2024-01-14,Hyderabad,Household,Toothpaste,4,1060.96,4243.84
+INV0165,2024-04-23,Kolkata,Household,Toothpaste,1,446.94,446.94
+INV0166,2024-04-22,Bengaluru,Household,Soap,8,286.78,2294.24
+INV0167,2024-02-10,Kolkata,Household,Soap,5,1124.14,5620.7
+INV0168,2024-02-27,Mumbai,Household,Toothpaste,2,949.82,1899.64
+INV0169,2024-07-02,Hyderabad,Groceries,Wheat Flour,5,1042.3,5211.5
+INV0170,2024-04-30,Hyderabad,Electronics,Smart Watch,4,940.73,3762.92
+INV0171,2024-06-02,Delhi,Beverages,Juice,9,1505.27,13547.43
+INV0172,2024-07-16,Bengaluru,Beverages,Tea,7,712.76,4989.32
+INV0173,2024-03-13,Mumbai,Household,Shampoo,5,1683.08,8415.4
+INV0174,2024-04-24,Delhi,Household,Toothpaste,9,994.47,8950.23
+INV0175,2024-04-06,Chennai,Electronics,LED Bulb,8,1869.06,14952.48
+INV0176,2024-04-08,Chennai,Beverages,Coffee,4,1719.23,6876.92
+INV0177,2024-07-09,Bengaluru,Clothing,Shirt,8,1425.19,11401.52
+INV0178,2024-06-15,Kolkata,Clothing,Jacket,3,1015.89,3047.67
+INV0179,2024-05-31,Chennai,Groceries,Wheat Flour,6,1745.92,10475.52
+INV0180,2024-04-26,Chennai,Clothing,Shirt,1,1458.77,1458.77
+INV0181,2024-04-30,Mumbai,Clothing,T-Shirt,5,710.19,3550.95
+INV0182,2024-06-21,Bengaluru,Clothing,Shirt,9,791.02,7119.18
+INV0183,2024-01-10,Chennai,Electronics,Smart Watch,10,183.42,1834.2
+INV0184,2024-01-24,Kolkata,Electronics,Charger,7,1957.76,13704.32
+INV0185,2024-06-26,Delhi,Groceries,Oil,5,1811.68,9058.4
+INV0186,2024-03-16,Mumbai,Groceries,Pulses,6,780.94,4685.64
+INV0187,2024-04-15,Chennai,Beverages,Coffee,10,1379.51,13795.1
+INV0188,2024-01-21,Delhi,Beverages,Coffee,10,1748.14,17481.4
+INV0189,2024-05-29,Hyderabad,Household,Soap,3,502.77,1508.31
+INV0190,2024-06-19,Bengaluru,Electronics,Smart Watch,1,1802.87,1802.87
+INV0191,2024-05-19,Kolkata,Clothing,Jeans,3,194.03,582.09
+INV0192,2024-06-12,Bengaluru,Electronics,LED Bulb,7,1396.11,9772.77
+INV0193,2024-04-08,Delhi,Clothing,Jeans,8,257.97,2063.76
+INV0194,2024-05-27,Bengaluru,Clothing,Saree,5,1985.75,9928.75
+INV0195,2024-04-11,Kolkata,Electronics,Earphones,5,65.79,328.95
+INV0196,2024-05-07,Kolkata,Groceries,Sugar,5,1562.69,7813.45
+INV0197,2024-02-26,Bengaluru,Beverages,Water Bottle,4,1260.74,5042.96
+INV0198,2024-06-14,Kolkata,Beverages,Tea,1,652.42,652.42
+INV0199,2024-04-03,Chennai,Clothing,Shirt,3,225.76,677.28
+INV0200,2024-04-16,Kolkata,Electronics,Power Bank,3,441.55,1324.65
+INV0201,2024-05-08,Chennai,Household,Shampoo,5,1669.42,8347.1
+INV0202,2024-07-10,Bengaluru,Electronics,Smart Watch,6,1618.25,9709.5
+INV0203,2024-07-12,Delhi,Clothing,Shirt,4,1727.27,6909.08
+INV0204,2024-01-24,Bengaluru,Clothing,Saree,7,77.14,539.98
+INV0205,2024-04-04,Hyderabad,Household,Detergent,5,1189.89,5949.45
+INV0206,2024-02-29,Kolkata,Electronics,Earphones,8,98.8,790.4
+INV0207,2024-02-26,Chennai,Household,Shampoo,2,1289.04,2578.08
+INV0208,2024-04-14,Kolkata,Clothing,Jeans,2,322.57,645.14
+INV0209,2024-01-30,Hyderabad,Groceries,Pulses,2,507.86,1015.72
+INV0210,2024-04-26,Hyderabad,Household,Soap,6,1357.45,8144.7
+INV0211,2024-07-09,Chennai,Household,Toothpaste,3,1776.56,5329.68
+INV0212,2024-04-14,Chennai,Groceries,Oil,5,113.8,569.0
+INV0213,2024-04-23,Hyderabad,Electronics,Charger,4,1718.13,6872.52
+INV0214,2024-06-14,Chennai,Groceries,Pulses,6,168.07,1008.42
+INV0215,2024-04-26,Mumbai,Electronics,Charger,2,1342.4,2684.8
+INV0216,2024-03-26,Mumbai,Household,Detergent,4,1978.2,7912.8
+INV0217,2024-07-14,Mumbai,Household,Soap,9,453.96,4085.64
+INV0218,2024-07-17,Bengaluru,Beverages,Coffee,3,1587.86,4763.58
+INV0219,2024-02-07,Bengaluru,Household,Detergent,3,1103.42,3310.26
+INV0220,2024-01-07,Kolkata,Beverages,Tea,3,78.98,236.94
+INV0221,2024-01-05,Bengaluru,Beverages,Water Bottle,3,567.47,1702.41
+INV0222,2024-01-30,Chennai,Beverages,Juice,2,978.68,1957.36
+INV0223,2024-01-28,Chennai,Electronics,LED Bulb,8,1032.49,8259.92
+INV0224,2024-07-19,Kolkata,Household,Detergent,9,638.18,5743.62
+INV0225,2024-04-12,Hyderabad,Groceries,Rice,7,1387.89,9715.23
+INV0226,2024-01-21,Mumbai,Clothing,Jacket,6,1236.18,7417.08
+INV0227,2024-06-08,Bengaluru,Groceries,Wheat Flour,10,1119.3,11193.0
+INV0228,2024-05-15,Chennai,Electronics,Smart Watch,5,934.75,4673.75
+INV0229,2024-06-28,Mumbai,Household,Toothpaste,2,1712.95,3425.9
+INV0230,2024-04-25,Hyderabad,Household,Soap,4,856.94,3427.76
+INV0231,2024-07-05,Hyderabad,Clothing,Jacket,2,659.47,1318.94
+INV0232,2024-02-09,Bengaluru,Electronics,Power Bank,8,180.91,1447.28
+INV0233,2024-01-25,Hyderabad,Groceries,Rice,6,1632.95,9797.7
+INV0234,2024-05-23,Chennai,Household,Detergent,9,692.81,6235.29
+INV0235,2024-06-19,Bengaluru,Groceries,Oil,7,1742.78,12199.46
+INV0236,2024-03-20,Chennai,Groceries,Pulses,6,252.02,1512.12
+INV0237,2024-06-17,Delhi,Household,Soap,8,487.28,3898.24
+INV0238,2024-04-04,Chennai,Groceries,Pulses,2,1537.08,3074.16
+INV0239,2024-05-23,Hyderabad,Household,Soap,10,1246.47,12464.7
+INV0240,2024-06-17,Chennai,Household,Detergent,5,106.46,532.3
+INV0241,2024-03-30,Bengaluru,Electronics,Power Bank,1,403.74,403.74
+INV0242,2024-04-12,Kolkata,Beverages,Water Bottle,2,326.66,653.32
+INV0243,2024-05-15,Kolkata,Groceries,Rice,4,783.58,3134.32
+INV0244,2024-04-04,Delhi,Clothing,Jeans,5,1457.11,7285.55
+INV0245,2024-01-14,Mumbai,Household,Cleaner,3,356.95,1070.85
+INV0246,2024-01-21,Kolkata,Household,Detergent,5,914.07,4570.35
+INV0247,2024-04-23,Chennai,Clothing,Jacket,7,582.68,4078.76
+INV0248,2024-04-20,Bengaluru,Household,Detergent,2,602.33,1204.66
+INV0249,2024-06-19,Chennai,Household,Toothpaste,5,138.56,692.8
+INV0250,2024-01-02,Mumbai,Clothing,Saree,4,637.77,2551.08
+INV0251,2024-03-15,Bengaluru,Beverages,Coffee,6,283.97,1703.82
+INV0252,2024-02-03,Delhi,Clothing,Jacket,7,1088.54,7619.78
+INV0253,2024-06-20,Chennai,Beverages,Water Bottle,6,190.55,1143.3
+INV0254,2024-04-27,Mumbai,Groceries,Oil,2,1731.11,3462.22
+INV0255,2024-04-13,Chennai,Household,Toothpaste,7,614.55,4301.85
+INV0256,2024-02-13,Bengaluru,Clothing,Shirt,10,947.19,9471.9
+INV0257,2024-01-28,Hyderabad,Electronics,Earphones,4,899.57,3598.28
+INV0258,2024-04-11,Mumbai,Clothing,Saree,5,1504.32,7521.6
+INV0259,2024-01-20,Delhi,Beverages,Soft Drink,9,1284.79,11563.11
+INV0260,2024-07-17,Delhi,Household,Cleaner,6,734.64,4407.84
+INV0261,2024-02-07,Mumbai,Beverages,Coffee,5,434.68,2173.4
+INV0262,2024-01-20,Kolkata,Household,Soap,3,1905.02,5715.06
+INV0263,2024-07-13,Chennai,Clothing,Jacket,10,925.37,9253.7
+INV0264,2024-06-09,Bengaluru,Household,Cleaner,6,344.37,2066.22
+INV0265,2024-06-10,Hyderabad,Groceries,Oil,5,1602.84,8014.2
+INV0266,2024-05-09,Bengaluru,Household,Detergent,2,655.3,1310.6
+INV0267,2024-04-04,Mumbai,Clothing,Shirt,5,199.63,998.15
+INV0268,2024-05-09,Chennai,Groceries,Sugar,7,952.29,6666.03
+INV0269,2024-05-26,Hyderabad,Household,Detergent,4,676.98,2707.92
+INV0270,2024-01-16,Delhi,Clothing,Saree,8,251.83,2014.64
+INV0271,2024-06-14,Chennai,Electronics,Earphones,3,126.33,378.99
+INV0272,2024-05-13,Chennai,Clothing,Jacket,10,359.56,3595.6
+INV0273,2024-04-14,Hyderabad,Electronics,Power Bank,6,1373.85,8243.1
+INV0274,2024-03-25,Mumbai,Groceries,Pulses,2,1138.03,2276.06
+INV0275,2024-07-04,Bengaluru,Clothing,Jeans,10,1752.9,17529.0
+INV0276,2024-06-18,Chennai,Electronics,Earphones,3,1837.66,5512.98
+INV0277,2024-06-01,Delhi,Electronics,Smart Watch,2,653.68,1307.36
+INV0278,2024-06-20,Delhi,Clothing,Jeans,9,232.23,2090.07
+INV0279,2024-01-05,Bengaluru,Clothing,Saree,6,652.29,3913.74
+INV0280,2024-02-19,Hyderabad,Beverages,Soft Drink,4,1999.95,7999.8
+INV0281,2024-01-26,Bengaluru,Beverages,Tea,9,1553.21,13978.89
+INV0282,2024-03-27,Kolkata,Household,Detergent,10,305.55,3055.5
+INV0283,2024-02-16,Delhi,Clothing,T-Shirt,10,1627.64,16276.4
+INV0284,2024-04-15,Mumbai,Beverages,Juice,6,1368.91,8213.46
+INV0285,2024-03-13,Chennai,Beverages,Juice,8,506.31,4050.48
+INV0286,2024-02-19,Hyderabad,Beverages,Soft Drink,6,1372.7,8236.2
+INV0287,2024-07-15,Hyderabad,Household,Toothpaste,5,1567.34,7836.7
+INV0288,2024-02-11,Hyderabad,Household,Cleaner,4,1612.46,6449.84
+INV0289,2024-06-13,Mumbai,Beverages,Soft Drink,8,1754.53,14036.24
+INV0290,2024-05-12,Kolkata,Household,Detergent,2,605.87,1211.74
+INV0291,2024-05-11,Hyderabad,Beverages,Soft Drink,3,1670.54,5011.62
+INV0292,2024-03-30,Hyderabad,Groceries,Wheat Flour,1,859.05,859.05
+INV0293,2024-03-01,Bengaluru,Clothing,Saree,7,1989.32,13925.24
+INV0294,2024-03-22,Mumbai,Electronics,Charger,2,1686.39,3372.78
+INV0295,2024-01-10,Delhi,Electronics,Charger,5,1838.92,9194.6
+INV0296,2024-04-30,Kolkata,Clothing,T-Shirt,8,1249.93,9999.44
+INV0297,2024-02-25,Bengaluru,Groceries,Rice,3,1120.17,3360.51
+INV0298,2024-01-29,Hyderabad,Household,Cleaner,5,513.4,2567.0
+INV0299,2024-04-17,Delhi,Groceries,Rice,10,941.37,9413.7
+INV0300,2024-05-17,Chennai,Groceries,Oil,1,1282.31,1282.31
